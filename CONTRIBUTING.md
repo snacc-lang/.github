@@ -19,7 +19,7 @@ A bug fix comes with a test that failed before. The rest is in [conventions](htt
 
 ## Using AI
 
-Go ahead, we do too (nearly all of snacc is written with it). A few rules so that nobody's time gets wasted:
+Go ahead, we use it too. A few rules so that nobody's time gets wasted:
 
 - **Say so.** One line in the pull request is enough: which tool, and for what.
 - **It's your code.** Read all of it, run it, and be able to explain it. "The AI wrote that" is no answer to a question.
