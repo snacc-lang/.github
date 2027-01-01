@@ -8,8 +8,6 @@ Thanks for having a look!
 
 **Want to change something bigger?** Start with an [idea](https://github.com/snacc-lang/snacc/discussions/categories/ideas), before the code. Say what you were trying to write and what got in the way, best with a program. Everybody can say what they think, and then the maintainer decides and writes down why. The language is small on purpose, so some good ideas still get a no, and it'd be sad to hear that after you wrote the code.
 
-**Looking for something to do?** Issues with [good first issue](https://github.com/snacc-lang/snacc/labels/good%20first%20issue) are small and say where to start.
-
 **Sending code:**
 
 ```sh
