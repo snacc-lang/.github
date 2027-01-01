@@ -11,10 +11,10 @@ Thanks for having a look!
 **Sending code:**
 
 ```sh
-./build                     # builds the compiler, from a released one
-(cd tests/vectors && ../../bin/snacc package fetch)   # once, what the suite compares with
-bin/snacc run tests         # the whole suite, a few minutes on a laptop
-bin/snacc format compiler   # the layout
+./build                                              # builds the compiler, from a released one
+(cd tests/vectors && ../../bin/snacc package fetch)  # once, what the suite compares with
+bin/snacc run tests                                  # the whole suite, a few minutes on a laptop
+bin/snacc format compiler                            # the layout
 bin/snacc check compiler --library library
 ```
 
