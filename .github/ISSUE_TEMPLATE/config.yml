@@ -1,5 +1,11 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Question
+    url: https://github.com/snacc-lang/snacc/discussions/categories/q-a
+    about: How do I ..., why does it ...
+  - name: Idea
+    url: https://github.com/snacc-lang/snacc/discussions/categories/ideas
+    about: Something you miss
   - name: Security hole
     url: https://github.com/snacc-lang/snacc/security/advisories/new
     about: Only the maintainers can read this

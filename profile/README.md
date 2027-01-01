@@ -11,6 +11,7 @@ main := (sys: System) {
 ```
 
 - [snacc](https://github.com/snacc-lang/snacc): the compiler, the library and all the tools
+- [discussions](https://github.com/snacc-lang/snacc/discussions): ask something, or show what you made
 - [snacc.bar](https://snacc.bar): the website, with a [tour](https://snacc.bar/manual/docs/tour) and the manual
 
 It's young and still changing, so expect a rough edge here and there. If you hit one, [tell us](https://github.com/snacc-lang/snacc/issues).
