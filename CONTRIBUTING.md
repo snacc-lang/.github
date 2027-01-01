@@ -17,6 +17,8 @@ bin/snacc check compiler --library library
 
 A bug fix comes with a test that failed before. The rest is in [conventions](https://github.com/snacc-lang/snacc/blob/main/docs/contributing/conventions.md).
 
+**Who owns it?** Nobody. snacc is in the public domain under the [Unlicense](https://unlicense.org), and what you send us goes there too. If you port something from elsewhere, say where it's from, so that it lands in [THIRD-PARTY](https://github.com/snacc-lang/snacc/blob/main/THIRD-PARTY) with its own terms.
+
 ## Using AI
 
 Go ahead, we use it too. A few rules so that nobody's time gets wasted:
